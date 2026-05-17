@@ -27,3 +27,9 @@ app.get('/api/premium', paymentGate({
 ```
 
 Clients without a valid `X-Payment-Proof` header receive `402` with `X-Payment-Details`.
+
+## Production Notes
+
+- Always use HTTPS — payment proofs must not be intercepted
+- Implement real on-chain proof verification in `verifyProof`
+- Consider rate-limiting payment-gated endpoints
