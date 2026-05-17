@@ -4,7 +4,7 @@ const sidebars = {
     {
       type: 'category',
       label: 'Getting Started',
-      items: ['getting-started/intro', 'getting-started/installation', 'getting-started/quickstart'],
+      items: ['getting-started/intro', 'getting-started/installation', 'getting-started/quickstart', 'getting-started/faq'],
     },
     {
       type: 'category',
