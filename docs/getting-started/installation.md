@@ -41,3 +41,11 @@ HORIZON_URL=https://horizon-testnet.stellar.org
 AGENT_SECRET_KEY=S...
 SPONSOR_SECRET_KEY=S...
 ```
+
+## Troubleshooting
+
+**`Cannot find module '@stellar/stellar-sdk'`**
+Run `npm install @stellar/stellar-sdk` in your project.
+
+**Rust WASM build fails**
+Ensure `wasm32-unknown-unknown` target is installed: `rustup target add wasm32-unknown-unknown`
