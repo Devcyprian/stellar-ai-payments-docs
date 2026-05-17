@@ -14,7 +14,7 @@ const sidebars = {
     {
       type: 'category',
       label: 'Contracts',
-      items: ['contracts/overview', 'contracts/agent-escrow', 'contracts/sponsored-fee-vault', 'contracts/payment-router'],
+      items: ['contracts/overview', 'contracts/agent-escrow', 'contracts/sponsored-fee-vault', 'contracts/payment-router', 'contracts/shared-types'],
     },
     {
       type: 'category',
