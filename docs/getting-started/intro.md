@@ -34,3 +34,11 @@ AI Agent
     ├── SponsoredFeeVault
     └── PaymentRouter
 ```
+
+## Quick Links
+
+- [Installation](installation)
+- [Quickstart](quickstart)
+- [x402 Protocol](../protocol/x402)
+- [Contract Reference](../contracts/overview)
+- [Wave 5 Guide](../wave/contribution-guide)
