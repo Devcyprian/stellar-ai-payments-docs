@@ -20,3 +20,16 @@ const balanceTool = createBalanceCheckTool(async (publicKey) => {
 // Add to your LangChain agent's tools array
 const tools = [payTool, balanceTool];
 ```
+
+## Advanced: safeExecutor
+
+Wrap your executor to catch errors gracefully:
+
+```typescript
+import { safeExecutor, createStellarPaymentTool } from '@stellar-ai-payments/adapters';
+
+const payTool = createStellarPaymentTool(safeExecutor(async ({ destination, amount }) => {
+  // may throw — safeExecutor catches and returns { success: false }
+  return { success: true, txHash: 'abc' };
+}));
+```
