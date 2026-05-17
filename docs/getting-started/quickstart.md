@@ -41,3 +41,12 @@ app.get('/api/data', paymentGate({
   verifyProof: async (proof) => true, // implement real verification
 }), (req, res) => res.json({ data: 'premium content' }));
 ```
+
+## Testnet vs Mainnet
+
+All examples use testnet by default. For mainnet:
+
+```typescript
+import { NETWORKS } from '@stellar-ai-payments/sdk';
+const helper = new StellarAccountHelper(NETWORKS.MAINNET.horizonUrl);
+```
