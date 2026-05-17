@@ -12,6 +12,7 @@ const config = {
   projectName: 'stellar-ai-payments-docs',
   onBrokenLinks: 'throw',
   onBrokenMarkdownLinks: 'warn',
+  metadata: [{ name: "keywords", content: "stellar, ai, payments, x402, soroban" }],
   i18n: { defaultLocale: 'en', locales: ['en'] },
 
   presets: [
