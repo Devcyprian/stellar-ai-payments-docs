@@ -34,3 +34,9 @@ if (!valid) throw new Error(reason);
 mgr.revoke(key.id);
 mgr.pruneExpired(); // clean up all expired keys
 ```
+
+## Security Notes
+
+- Store session keys in memory only — never persist secret keys to disk
+- Use the shortest TTL that satisfies your use case
+- Revoke keys immediately after use when possible
