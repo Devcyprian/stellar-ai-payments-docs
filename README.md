@@ -22,3 +22,7 @@ npm install
 npm start        # dev server at localhost:3000
 npm run build    # production build → build/
 ```
+
+## License
+
+MIT © Devcyprian
