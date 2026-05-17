@@ -25,3 +25,7 @@ for (const block of response.content) {
   }
 }
 ```
+
+## Streaming
+
+For streaming responses, process `tool_use` blocks as they arrive in the stream and dispatch each one immediately.
