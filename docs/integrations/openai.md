@@ -29,3 +29,22 @@ for (const call of response.choices[0].message.tool_calls ?? []) {
   );
 }
 ```
+
+## Full Dispatcher Example
+
+```typescript
+const result = await dispatchToolCall(
+  call.id,
+  call.function.name,
+  JSON.parse(call.function.arguments),
+  {
+    stellar_send_payment: async ({ destination, amount }) => {
+      // submit tx
+      return `Sent ${amount} XLM to ${destination}`;
+    },
+    stellar_get_balance: async ({ publicKey }) => {
+      return `Balance: 42 XLM`;
+    },
+  }
+);
+```
