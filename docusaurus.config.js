@@ -49,6 +49,7 @@ const config = {
             items: [
               { label: 'SDK', href: 'https://github.com/Devcyprian/stellar-ai-payments-sdk' },
               { label: 'Contracts', href: 'https://github.com/Devcyprian/stellar-ai-payments-contracts' },
+              { label: 'Docs', href: 'https://devcyprian.github.io/stellar-ai-payments-docs/' },
               { label: 'Adapters', href: 'https://github.com/Devcyprian/stellar-ai-payments-adapters' },
             ],
           },
