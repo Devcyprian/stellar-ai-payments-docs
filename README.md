@@ -1,3 +1,5 @@
+![CI](https://github.com/Devcyprian/stellar-ai-payments-docs/actions/workflows/ci.yml/badge.svg)
+
 # stellar-ai-payments-docs
 
 Docusaurus documentation site for the Stellar AI Payments ecosystem.
