@@ -1,0 +1,32 @@
+/** @type {import('@docusaurus/plugin-content-docs').SidebarsConfig} */
+const sidebars = {
+  docs: [
+    {
+      type: 'category',
+      label: 'Getting Started',
+      items: ['getting-started/intro', 'getting-started/installation', 'getting-started/quickstart'],
+    },
+    {
+      type: 'category',
+      label: 'Protocol',
+      items: ['protocol/x402', 'protocol/mpp', 'protocol/session-keys', 'protocol/fee-sponsorship'],
+    },
+    {
+      type: 'category',
+      label: 'Contracts',
+      items: ['contracts/agent-escrow', 'contracts/sponsored-fee-vault', 'contracts/payment-router'],
+    },
+    {
+      type: 'category',
+      label: 'Integrations',
+      items: ['integrations/langchain', 'integrations/openai', 'integrations/claude', 'integrations/express'],
+    },
+    {
+      type: 'category',
+      label: 'Stellar Wave',
+      items: ['wave/contribution-guide', 'wave/branch-model', 'wave/pr-checklist'],
+    },
+  ],
+};
+
+module.exports = sidebars;
