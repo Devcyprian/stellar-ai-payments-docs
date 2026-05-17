@@ -19,7 +19,7 @@ const sidebars = {
     {
       type: 'category',
       label: 'Integrations',
-      items: ['integrations/langchain', 'integrations/openai', 'integrations/claude', 'integrations/express'],
+      items: ['integrations/overview', 'integrations/langchain', 'integrations/openai', 'integrations/claude', 'integrations/express'],
     },
     {
       type: 'category',
