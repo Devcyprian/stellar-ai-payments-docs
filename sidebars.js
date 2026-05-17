@@ -9,7 +9,7 @@ const sidebars = {
     {
       type: 'category',
       label: 'Protocol',
-      items: ['protocol/x402', 'protocol/mpp', 'protocol/session-keys', 'protocol/fee-sponsorship'],
+      items: ['protocol/overview', 'protocol/x402', 'protocol/mpp', 'protocol/session-keys', 'protocol/fee-sponsorship'],
     },
     {
       type: 'category',
