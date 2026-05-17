@@ -24,7 +24,7 @@ const sidebars = {
     {
       type: 'category',
       label: 'Stellar Wave',
-      items: ['wave/overview', 'wave/contribution-guide', 'wave/branch-model', 'wave/pr-checklist'],
+      items: ['wave/overview', 'wave/contribution-guide', 'wave/branch-model', 'wave/pr-checklist', 'wave/roadmap'],
     },
   ],
 };
