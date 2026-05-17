@@ -26,3 +26,9 @@ const result = buildFeeBump({
 The `SponsoredFeeVault` Soroban contract stores XLM and lets registered agents deduct fees up to their per-tx allowance.
 
 See [SponsoredFeeVault contract reference](../contracts/sponsored-fee-vault).
+
+## Limits
+
+- Fee-bump base fee must be ≥ inner transaction base fee
+- Sponsor account must have sufficient XLM for fees
+- One fee-bump per inner transaction
