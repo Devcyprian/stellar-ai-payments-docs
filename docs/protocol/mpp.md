@@ -25,3 +25,9 @@ const result = buildMppTransaction({
 ```
 
 All splits are in one atomic transaction — either all succeed or all fail.
+
+## Limits
+
+- Max operations per transaction: 100 (Stellar protocol limit)
+- Each split is one `payment` operation
+- All splits must use the same source account
